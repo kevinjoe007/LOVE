@@ -1,0 +1,25 @@
+
+.head{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    text-align: left;
+}
+a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+.Joe{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    text-align: left;
+}
+.miru1{
+    text-align: right;
+}
+.container {
+    text-align: center;
+    min-height: 100vh;
+}
+body{
+    background-color: rgb(236, 36, 70);
+}
